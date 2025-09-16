@@ -1,0 +1,9 @@
+{
+  "name": "WIDI",
+  "version": "1.0.3",
+  "description": "Release details for WIDI version 1.0.3",
+  "modules": [
+    "test_01: undefined#1.0.6"
+  ],
+  "release_notes": ""
+}
